@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" style="display: none;">
+    <defs>
+        <linearGradient id="PSgrad_0" x1="0%" x2="0%" y1="100%" y2="0%">
+            <stop offset="0%" stop-color="rgb(97,97,97)" stop-opacity="1" />
+            <stop offset="100%" stop-color="rgb(255,255,255)" stop-opacity="1" />
+        </linearGradient>
+    </defs>
+
+    <symbol id="jeweller" viewBox="0 0 36 28">
+        <path fill-rule="evenodd" d="M27.717,8.935 L30.771,1.195 L35.826,8.935 L27.717,8.935 ZM19.483,0.003 L28.743,0.003 L25.668,7.797 L19.483,0.003 ZM12.394,8.935 L18.000,1.872 L23.606,8.935 L12.394,8.935 ZM7.257,0.003 L16.517,0.003 L10.332,7.797 L7.257,0.003 ZM0.174,8.935 L5.229,1.195 L8.283,8.935 L0.174,8.935 ZM15.806,27.997 L0.478,11.257 L9.200,11.257 L15.806,27.997 ZM24.303,11.257 L18.000,27.229 L11.697,11.257 L24.303,11.257 ZM35.522,11.257 L20.194,27.997 L26.800,11.257 L35.522,11.257 Z"/>
+    </symbol>
+</svg>

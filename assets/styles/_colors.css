@@ -1,0 +1,10 @@
+:root {
+    --white: #fff;
+    --feature-radial-stop1: #2b2b2b;
+    --feature-radial-stop2: #000000;
+    --feature-button-action-color: #898989;
+    --button-linear-gradient-stop1: #000000;
+    --button-linear-gradient-stop2: #757575;
+    --footer-radial-stop1: #292929;
+    --footer-radial-stop2: #000000;
+}

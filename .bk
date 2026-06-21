@@ -1,0 +1,13 @@
+section.feature_products .feature_product figure {display: flex; flex-flow: column wrap;}
+/* section.feature_products .feature_product figure img {flex: 1; width: 100%;  order: 1; place-self: center;} */
+section.feature_products .feature_product figure figcaption {margin: 1em 0; text-align: center; line-height: 2em;}
+section.feature_products .feature_product figure figcaption .feature_kind {text-transform: uppercase; color: #898989;}
+section.feature_products .feature_product figure figcaption .feature_name {font-size: 1.5625em;}
+section.feature_products .feature_product figure figcaption .feature_price_tag {color: #898989; font-size: smaller;}
+
+section.feature_products .feature_product.feature_carousel header {display: flex; align-items: center; justify-content: space-between; padding: 1em auto;}
+section.feature_products .feature_product.feature_carousel header h1 {font-size: 2em;}
+section.feature_products .feature_product.feature_carousel header button {cursor: pointer; border-radius: 100%; background-color: transparent; padding: .5em; width: 30px; height: 30px; margin: .125em .25em; fill: #ccc; border: 1px solid #898989; transition: all .6s;}
+section.feature_products .feature_product.feature_carousel header button svg {width: 1em; height: 1em;}
+section.feature_products .feature_product.feature_carousel header button:hover {background-color: #898989;}
+section.feature_products .feature_product.feature_carousel figure img {flex: 1; width: 100%; max-width: 200px; order: 0;}
